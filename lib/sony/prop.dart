@@ -1,0 +1,69 @@
+/// Sony property and control codes. Values live in `catalog.dart`.
+abstract final class Prop {
+  // Settings
+  static const compression = 0x5004;
+  static const whiteBalance = 0x5005;
+  static const aperture = 0x5007;
+  static const focusMode = 0x500A;
+  static const metering = 0x500B;
+  static const flashMode = 0x500C;
+  static const exposureProgram = 0x500E;
+  static const exposureBias = 0x5010;
+  static const driveMode = 0x5013;
+  static const flashCompensation = 0xD200;
+  static const dynamicRange = 0xD201;
+  static const imageSize = 0xD203;
+  static const shutterSpeed = 0xD20D;
+  static const batteryIndicator = 0xD20E;
+  static const colorTemperature = 0xD20F;
+  static const tintGreenMagenta = 0xD210;
+  static const aspectRatio = 0xD211;
+  static const focusStatus = 0xD213;
+  static const objectInMemory = 0xD215;
+  static const aeLockStatus = 0xD217;
+  static const batteryLevel = 0xD218;
+  static const sensorCrop = 0xD219;
+  static const pictureEffect = 0xD21B;
+  static const tintAmberBlue = 0xD21C;
+  static const recordingState = 0xD21D;
+  static const iso = 0xD21E;
+  static const liveViewStatus = 0xD221;
+  static const saveDestination = 0xD222;
+  static const exposureBiasDirect = 0xD224;
+  static const isoDirect = 0xD226;
+  static const shutterSpeedDirect = 0xD229;
+  static const focusArea = 0xD22C;
+  static const liveViewEffect = 0xD231;
+  static const pictureProfile = 0xD23F;
+  static const creativeStyle = 0xD240;
+  static const movieFormat = 0xD241;
+  static const movieSetting = 0xD242;
+  static const cardStatus = 0xD248;
+  static const cardShots = 0xD249;
+  static const cardSeconds = 0xD24A;
+  static const focusPosition = 0xD24C;
+  static const intervalMode = 0xD24F;
+  static const overheating = 0xD251;
+  static const jpegQuality = 0xD252;
+  static const fileFormat = 0xD253;
+  static const priorityMode = 0xD25A;
+  static const zoomEnabled = 0xD25B;
+  static const zoomScale = 0xD25C;
+  static const zoomSetting = 0xD25F;
+  static const redEye = 0xD263;
+  static const pcSaveSize = 0xD268;
+  static const pcSaveFormat = 0xD269;
+  static const liveViewQuality = 0xD26A;
+
+  // Controls
+  static const halfPress = 0xD2C1;
+  static const fullPress = 0xD2C2;
+  static const aeLock = 0xD2C3;
+  static const movieButton = 0xD2C8;
+  static const focusMagnifier = 0xD2CB;
+  static const focusMagnifierOff = 0xD2CC;
+  static const focusNudge = 0xD2D1;
+  static const awbLock = 0xD2D9;
+  static const focusPoint = 0xD2DC;
+  static const zoom = 0xD2DD;
+}

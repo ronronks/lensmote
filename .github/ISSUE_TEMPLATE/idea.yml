@@ -1,0 +1,15 @@
+name: Feature idea
+description: Suggest something for Lensmote
+labels: [idea]
+body:
+  - type: textarea
+    id: need
+    attributes:
+      label: What are you trying to do?
+      description: Describe the setup (for example, filming yourself with the phone on a rig).
+    validations:
+      required: true
+  - type: textarea
+    id: idea
+    attributes:
+      label: What would help?

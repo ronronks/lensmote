@@ -1,0 +1,31 @@
+name: lensmote
+description: "Remote control and field monitor for the Sony ZV-E10."
+publish_to: "none"
+version: 0.3.0+7
+
+environment:
+  sdk: ^3.8.0
+
+dependencies:
+  flutter:
+    sdk: flutter
+  lensmote_darwin:
+    path: packages/lensmote_darwin
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+
+flutter:
+  uses-material-design: true
+  shaders:
+    - shaders/monitor.frag
+  fonts:
+    - family: Lensmote
+      fonts:
+        - asset: assets/fonts/RobotoCondensed-Light.ttf
+          weight: 300
+        - asset: assets/fonts/RobotoCondensed-Regular.ttf
+        - asset: assets/fonts/RobotoCondensed-Bold.ttf
+          weight: 700

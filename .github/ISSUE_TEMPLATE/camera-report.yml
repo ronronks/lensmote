@@ -1,0 +1,40 @@
+name: Camera report
+description: Report how Lensmote works (or doesn't) with your Sony camera
+labels: [camera report]
+body:
+  - type: input
+    id: camera
+    attributes:
+      label: Camera model and firmware
+      placeholder: Sony ZV-E10, firmware 2.00
+    validations:
+      required: true
+  - type: input
+    id: device
+    attributes:
+      label: Phone, tablet, or computer
+      placeholder: Pixel 9, Android 16
+    validations:
+      required: true
+  - type: dropdown
+    id: connection
+    attributes:
+      label: Connection
+      options: [USB-C cable, Wi-Fi, Bluetooth]
+    validations:
+      required: true
+  - type: textarea
+    id: result
+    attributes:
+      label: What worked and what didn't?
+      placeholder: Live view worked over USB-C, ISO showed a raw number...
+    validations:
+      required: true
+  - type: textarea
+    id: report
+    attributes:
+      label: Camera report (or Technical details)
+      description: >-
+        All settings → Camera → Copy camera report.
+        If it didn't connect at all, paste Technical details from the home screen instead.
+      render: text

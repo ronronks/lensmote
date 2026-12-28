@@ -1,0 +1,22 @@
+name: lensmote_darwin
+description: USB, Bluetooth and system services for Lensmote on iPhone, iPad and Mac.
+publish_to: "none"
+version: 0.1.0
+
+environment:
+  sdk: ^3.8.0
+  flutter: ">=3.29.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+flutter:
+  plugin:
+    platforms:
+      ios:
+        pluginClass: LensmoteDarwinPlugin
+        sharedDarwinSource: true
+      macos:
+        pluginClass: LensmoteDarwinPlugin
+        sharedDarwinSource: true
